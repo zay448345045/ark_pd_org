@@ -61,6 +61,9 @@ public class ItemSpriteSheet {
     public static final int CATA_HOLDER = PLACEHOLDERS + 13;
     public static final int ELIXIR_HOLDER = PLACEHOLDERS + 14;
     public static final int SPELL_HOLDER = PLACEHOLDERS + 15;
+    //placeholder slots — atlas art not yet drawn for these
+    public static final int MOB_HOLDER = SOMETHING;
+    public static final int DOCUMENT_HOLDER = SOMETHING;
 
     static {
         assignItemRect(SOMETHING, 16, 16);
@@ -537,6 +540,8 @@ public class ItemSpriteSheet {
     public static final int WAND_MOSTIMA = WANDS + 16;
     public static final int WAND_LAVA = WANDS + 17;
     public static final int WAND_PODENCO = WANDS + 18;
+
+    public static final int WRENCH = WANDS + 19;
 
     static {
         for (int i = WANDS; i < WANDS + 31; i++)
